@@ -772,5 +772,3 @@ In Settings, staff sees **Unlock Owner Access** button. Clicking prompts for the
 | **B2B** | Business-to-Business |
 
 ---
-
-**End of documentation.** Save this file as `DOCUMENTATION.md` at the root of your `booker/` project so it travels with the code when you push to GitHub.
